@@ -1,7 +1,7 @@
 {
-  "version": "1.0.21",
-  "title": "Abondonware",
-  "summary": "This Version of YTD is Abandonware and will no longer receive updates.",
+  "version": "1.0.22",
+  "title": "Null",
+  "summary": "This program is no longer allowed to be used by anyone. Thx for using.",
   "downloadUrl": "https://raw.githubusercontent.com/Elite519/YTD-Releases/main/ytd.zip",
   "updaterUrl": "https://raw.githubusercontent.com/Elite519/YTD-Releases/main/YTD.Updater.exe",
   "sha256": "",
@@ -10,7 +10,7 @@
   "changes": [
     {
       "type": "warning",
-      "text": "No longer getting updates"
+      "text": "YTD Disabled"
     }
   ]
 }
